@@ -1,0 +1,201 @@
+﻿incident_id,incident_date,location_id,incident_type_id,system_affected,issue_type,priority,downtime_minutes,status,resolution_time_hours
+5001,3/30/2026,2,7,Workstation,Slow Performance,Low,10,Resolved,1.5
+5002,3/1/2026,12,12,Network,VPN Connection Issue,Medium,23,Resolved,3.5
+5003,5/15/2026,2,2,POS Terminal,Frozen Screen,Medium,48,Resolved,10.5
+5004,5/25/2026,9,17,Inventory System,Inventory Sync Error,High,122,Resolved,16
+5005,2/2/2026,10,27,Payment System,Refund Processing Error,Medium,35,Resolved,5.5
+5006,3/17/2026,9,24,Time Clock,Offline Device,High,91,Resolved,9.5
+5007,3/20/2026,6,19,Inventory System,Stock Count Mismatch,Low,16,Resolved,3.5
+5008,4/22/2026,8,10,Network,Wi-Fi Dropout,High,122,Resolved,9.5
+5009,4/9/2026,11,3,POS Terminal,Card Reader Failure,High,111,Resolved,14.5
+5010,3/13/2026,4,16,Printer,Driver Error,Medium,59,Resolved,4
+5011,1/28/2026,7,18,Inventory System,Barcode Scanner Failure,Medium,22,Resolved,4.5
+5012,5/28/2026,5,17,Inventory System,Inventory Sync Error,High,148,Resolved,7.5
+5013,4/13/2026,4,18,Inventory System,Barcode Scanner Failure,Medium,30,Resolved,9.5
+5014,1/7/2026,10,18,Inventory System,Barcode Scanner Failure,Medium,46,Resolved,7.5
+5015,5/13/2026,5,16,Printer,Driver Error,Medium,49,Resolved,7
+5016,1/10/2026,5,5,Workstation,Login Failure,Medium,56,Resolved,10
+5017,2/23/2026,6,9,Network,Internet Outage,Critical,208,Resolved,29
+5018,2/20/2026,5,22,Time Clock,Clock-In Sync Error,Medium,22,Resolved,10.5
+5019,5/9/2026,6,22,Time Clock,Clock-In Sync Error,Medium,37,Resolved,4.5
+5020,1/23/2026,2,26,Payment System,Card Reader Timeout,Critical,249,Resolved,34.5
+5021,3/6/2026,5,26,Payment System,Card Reader Timeout,Critical,238,Open,
+5022,3/10/2026,5,28,Payment System,Batch Settlement Error,High,134,Resolved,11
+5023,5/21/2026,6,10,Network,Wi-Fi Dropout,High,123,Resolved,15
+5024,3/31/2026,12,21,Time Clock,Badge Reader Failure,Medium,22,Open,
+5025,4/1/2026,8,11,Network,Router Failure,Critical,240,Resolved,25.5
+5026,1/10/2026,11,2,POS Terminal,Frozen Screen,Medium,49,Resolved,11.5
+5027,2/28/2026,12,2,POS Terminal,Frozen Screen,Medium,32,Resolved,9
+5028,4/2/2026,2,1,POS Terminal,Payment Failure,High,90,Resolved,17.5
+5029,5/23/2026,9,27,Payment System,Refund Processing Error,Medium,23,Resolved,12
+5030,1/2/2026,11,7,Workstation,Slow Performance,Low,14,Resolved,1
+5031,1/5/2026,9,13,Printer,Paper Jam,Low,9,Resolved,0.5
+5032,3/24/2026,2,25,Payment System,Payment Authorization Delay,High,111,Resolved,22.5
+5033,3/11/2026,5,27,Payment System,Refund Processing Error,Medium,39,Resolved,6.5
+5034,5/8/2026,12,20,Inventory System,Application Timeout,Medium,25,Resolved,11.5
+5035,3/19/2026,3,20,Inventory System,Application Timeout,Medium,27,Resolved,3.5
+5036,1/20/2026,12,24,Time Clock,Offline Device,High,94,Resolved,17
+5037,3/2/2026,3,21,Time Clock,Badge Reader Failure,Medium,21,Resolved,5
+5038,3/10/2026,3,12,Network,VPN Connection Issue,Medium,60,Resolved,2.5
+5039,4/10/2026,11,19,Inventory System,Stock Count Mismatch,Low,20,Resolved,3
+5040,4/28/2026,1,7,Workstation,Slow Performance,Low,19,Resolved,2.5
+5041,2/11/2026,7,20,Inventory System,Application Timeout,Medium,44,Resolved,6.5
+5042,4/17/2026,5,4,POS Terminal,Receipt Printer Error,Medium,38,Open,
+5043,1/18/2026,2,11,Network,Router Failure,Critical,272,Open,
+5044,3/8/2026,9,9,Network,Internet Outage,Critical,222,Open,
+5045,3/15/2026,4,18,Inventory System,Barcode Scanner Failure,Medium,36,Resolved,3.5
+5046,4/16/2026,5,4,POS Terminal,Receipt Printer Error,Medium,24,Resolved,12
+5047,1/18/2026,8,4,POS Terminal,Receipt Printer Error,Medium,25,Resolved,6
+5048,4/22/2026,12,23,Time Clock,Login Failure,Medium,59,Resolved,9.5
+5049,2/28/2026,10,16,Printer,Driver Error,Medium,59,Resolved,9.5
+5050,3/20/2026,10,13,Printer,Paper Jam,Low,24,Resolved,3.5
+5051,2/18/2026,6,27,Payment System,Refund Processing Error,Medium,55,Resolved,8.5
+5052,1/14/2026,5,14,Printer,Toner Low,Low,20,Resolved,3.5
+5053,3/1/2026,4,24,Time Clock,Offline Device,High,63,Open,
+5054,1/28/2026,7,4,POS Terminal,Receipt Printer Error,Medium,39,Resolved,4
+5055,1/19/2026,1,12,Network,VPN Connection Issue,Medium,27,Resolved,7.5
+5056,5/15/2026,12,13,Printer,Paper Jam,Low,16,Resolved,3
+5057,3/24/2026,7,10,Network,Wi-Fi Dropout,High,73,Resolved,10
+5058,4/8/2026,12,9,Network,Internet Outage,Critical,215,Resolved,31.5
+5059,3/1/2026,8,3,POS Terminal,Card Reader Failure,High,111,Open,
+5060,1/18/2026,3,4,POS Terminal,Receipt Printer Error,Medium,38,Resolved,10.5
+5061,1/18/2026,4,3,POS Terminal,Card Reader Failure,High,118,Resolved,15
+5062,2/18/2026,9,12,Network,VPN Connection Issue,Medium,36,Resolved,9
+5063,3/14/2026,3,15,Printer,Invoice Not Printing,Medium,30,Resolved,9.5
+5064,1/4/2026,7,13,Printer,Paper Jam,Low,5,Resolved,2
+5065,3/13/2026,3,8,Workstation,Blue Screen Error,High,124,Open,
+5066,1/13/2026,4,10,Network,Wi-Fi Dropout,High,73,Resolved,19.5
+5067,5/17/2026,3,19,Inventory System,Stock Count Mismatch,Low,8,Resolved,2.5
+5068,1/8/2026,12,19,Inventory System,Stock Count Mismatch,Low,11,Resolved,1.5
+5069,3/16/2026,9,28,Payment System,Batch Settlement Error,High,100,Resolved,18.5
+5070,5/12/2026,4,4,POS Terminal,Receipt Printer Error,Medium,55,Resolved,4
+5071,3/24/2026,9,8,Workstation,Blue Screen Error,High,114,Resolved,15.5
+5072,1/31/2026,3,10,Network,Wi-Fi Dropout,High,110,Open,
+5073,2/2/2026,4,3,POS Terminal,Card Reader Failure,High,69,Resolved,20
+5074,5/12/2026,4,4,POS Terminal,Receipt Printer Error,Medium,55,Resolved,7
+5075,3/13/2026,3,4,POS Terminal,Receipt Printer Error,Medium,48,Resolved,10.5
+5076,4/27/2026,9,10,Network,Wi-Fi Dropout,High,81,Resolved,14
+5077,2/17/2026,4,28,Payment System,Batch Settlement Error,High,113,Open,
+5078,3/25/2026,3,9,Network,Internet Outage,Critical,247,Resolved,42.5
+5079,1/20/2026,1,5,Workstation,Login Failure,Medium,50,Resolved,12
+5080,3/11/2026,8,20,Inventory System,Application Timeout,Medium,41,Resolved,10.5
+5081,4/6/2026,6,24,Time Clock,Offline Device,High,91,Resolved,17.5
+5082,1/8/2026,6,19,Inventory System,Stock Count Mismatch,Low,19,Resolved,2.5
+5083,3/16/2026,8,24,Time Clock,Offline Device,High,88,Open,
+5084,4/22/2026,4,12,Network,VPN Connection Issue,Medium,44,Resolved,10.5
+5085,5/31/2026,6,19,Inventory System,Stock Count Mismatch,Low,20,Resolved,0.5
+5086,4/1/2026,10,27,Payment System,Refund Processing Error,Medium,48,Resolved,11.5
+5087,5/6/2026,3,9,Network,Internet Outage,Critical,182,Resolved,23.5
+5088,5/19/2026,1,11,Network,Router Failure,Critical,299,Resolved,33
+5089,1/7/2026,6,22,Time Clock,Clock-In Sync Error,Medium,43,Resolved,11.5
+5090,5/31/2026,4,3,POS Terminal,Card Reader Failure,High,91,Resolved,24
+5091,1/19/2026,2,23,Time Clock,Login Failure,Medium,55,Resolved,10.5
+5092,5/1/2026,5,22,Time Clock,Clock-In Sync Error,Medium,56,Resolved,3
+5093,3/4/2026,10,8,Workstation,Blue Screen Error,High,78,Resolved,14.5
+5094,3/20/2026,10,23,Time Clock,Login Failure,Medium,52,Resolved,10.5
+5095,3/23/2026,4,10,Network,Wi-Fi Dropout,High,118,Open,
+5096,1/11/2026,7,25,Payment System,Payment Authorization Delay,High,65,Resolved,7.5
+5097,2/16/2026,10,22,Time Clock,Clock-In Sync Error,Medium,43,Resolved,8.5
+5098,4/15/2026,2,25,Payment System,Payment Authorization Delay,High,98,Resolved,17.5
+5099,1/30/2026,5,18,Inventory System,Barcode Scanner Failure,Medium,44,Open,
+5100,2/25/2026,4,8,Workstation,Blue Screen Error,High,116,Open,
+5101,2/16/2026,11,12,Network,VPN Connection Issue,Medium,34,Resolved,5
+5102,2/14/2026,11,24,Time Clock,Offline Device,High,109,Resolved,6
+5103,5/18/2026,12,5,Workstation,Login Failure,Medium,57,Resolved,11.5
+5104,1/10/2026,8,2,POS Terminal,Frozen Screen,Medium,34,Resolved,8.5
+5105,2/22/2026,8,17,Inventory System,Inventory Sync Error,High,135,Resolved,11.5
+5106,3/11/2026,3,27,Payment System,Refund Processing Error,Medium,31,Resolved,3.5
+5107,5/16/2026,5,23,Time Clock,Login Failure,Medium,20,Resolved,9
+5108,2/16/2026,11,25,Payment System,Payment Authorization Delay,High,106,Resolved,19.5
+5109,5/15/2026,12,16,Printer,Driver Error,Medium,52,Open,
+5110,3/12/2026,3,28,Payment System,Batch Settlement Error,High,97,Open,
+5111,3/3/2026,5,19,Inventory System,Stock Count Mismatch,Low,22,Resolved,4
+5112,1/19/2026,1,5,Workstation,Login Failure,Medium,38,Resolved,10
+5113,4/19/2026,12,22,Time Clock,Clock-In Sync Error,Medium,26,Resolved,5.5
+5114,4/7/2026,3,7,Workstation,Slow Performance,Low,23,Resolved,2
+5115,5/4/2026,7,12,Network,VPN Connection Issue,Medium,29,Resolved,9.5
+5116,5/27/2026,8,23,Time Clock,Login Failure,Medium,52,Resolved,3.5
+5117,4/5/2026,3,19,Inventory System,Stock Count Mismatch,Low,21,Resolved,2.5
+5118,1/11/2026,1,24,Time Clock,Offline Device,High,128,Resolved,7.5
+5119,4/4/2026,1,2,POS Terminal,Frozen Screen,Medium,45,Resolved,9
+5120,3/12/2026,6,14,Printer,Toner Low,Low,24,Resolved,4
+5121,1/25/2026,3,4,POS Terminal,Receipt Printer Error,Medium,29,Resolved,5
+5122,2/9/2026,11,28,Payment System,Batch Settlement Error,High,102,Resolved,21.5
+5123,4/16/2026,11,1,POS Terminal,Payment Failure,High,127,Resolved,13.5
+5124,3/16/2026,11,8,Workstation,Blue Screen Error,High,81,Resolved,11.5
+5125,5/23/2026,1,12,Network,VPN Connection Issue,Medium,36,Resolved,3.5
+5126,4/17/2026,9,3,POS Terminal,Card Reader Failure,High,119,Open,
+5127,5/16/2026,1,2,POS Terminal,Frozen Screen,Medium,58,Resolved,2.5
+5128,3/24/2026,6,26,Payment System,Card Reader Timeout,Critical,258,Resolved,25
+5129,1/9/2026,9,23,Time Clock,Login Failure,Medium,21,Resolved,9.5
+5130,5/7/2026,1,21,Time Clock,Badge Reader Failure,Medium,50,Open,
+5131,3/7/2026,5,18,Inventory System,Barcode Scanner Failure,Medium,22,Resolved,3
+5132,1/18/2026,5,28,Payment System,Batch Settlement Error,High,71,Open,
+5133,4/5/2026,7,27,Payment System,Refund Processing Error,Medium,57,Resolved,7.5
+5134,1/11/2026,2,5,Workstation,Login Failure,Medium,28,Resolved,11
+5135,3/16/2026,8,7,Workstation,Slow Performance,Low,7,Resolved,1
+5136,1/24/2026,5,15,Printer,Invoice Not Printing,Medium,47,Resolved,2.5
+5137,3/6/2026,1,25,Payment System,Payment Authorization Delay,High,111,Resolved,12
+5138,3/5/2026,11,1,POS Terminal,Payment Failure,High,68,Resolved,7
+5139,5/30/2026,6,9,Network,Internet Outage,Critical,191,Resolved,32
+5140,5/15/2026,2,4,POS Terminal,Receipt Printer Error,Medium,54,Resolved,11.5
+5141,3/16/2026,3,13,Printer,Paper Jam,Low,5,Resolved,1
+5142,5/26/2026,1,1,POS Terminal,Payment Failure,High,146,Resolved,20
+5143,4/14/2026,12,6,Workstation,Application Crash,High,76,Open,
+5144,4/12/2026,10,8,Workstation,Blue Screen Error,High,92,Resolved,19
+5145,5/4/2026,9,1,POS Terminal,Payment Failure,High,135,Resolved,22.5
+5146,2/2/2026,9,27,Payment System,Refund Processing Error,Medium,44,Resolved,3
+5147,3/25/2026,12,23,Time Clock,Login Failure,Medium,59,Resolved,9.5
+5148,2/14/2026,11,5,Workstation,Login Failure,Medium,49,Resolved,8
+5149,4/19/2026,10,3,POS Terminal,Card Reader Failure,High,135,Resolved,7.5
+5150,5/1/2026,11,22,Time Clock,Clock-In Sync Error,Medium,26,Resolved,5.5
+5151,5/19/2026,7,27,Payment System,Refund Processing Error,Medium,34,Resolved,11
+5152,5/15/2026,5,7,Workstation,Slow Performance,Low,11,Resolved,0.5
+5153,4/29/2026,5,4,POS Terminal,Receipt Printer Error,Medium,44,Open,
+5154,2/6/2026,5,22,Time Clock,Clock-In Sync Error,Medium,22,Resolved,7
+5155,4/17/2026,8,24,Time Clock,Offline Device,High,105,Resolved,7.5
+5156,5/9/2026,5,2,POS Terminal,Frozen Screen,Medium,47,Open,
+5157,4/28/2026,9,13,Printer,Paper Jam,Low,13,Resolved,0.5
+5158,3/24/2026,12,10,Network,Wi-Fi Dropout,High,88,Open,
+5159,2/13/2026,9,25,Payment System,Payment Authorization Delay,High,90,Resolved,14
+5160,2/25/2026,12,20,Inventory System,Application Timeout,Medium,20,Resolved,9
+5161,4/18/2026,3,15,Printer,Invoice Not Printing,Medium,30,Resolved,5
+5162,3/11/2026,9,8,Workstation,Blue Screen Error,High,61,Resolved,15
+5163,5/15/2026,3,9,Network,Internet Outage,Critical,157,Resolved,16.5
+5164,1/5/2026,8,1,POS Terminal,Payment Failure,High,134,Open,
+5165,2/13/2026,6,28,Payment System,Batch Settlement Error,High,65,Resolved,18.5
+5166,1/25/2026,11,17,Inventory System,Inventory Sync Error,High,115,Resolved,9
+5167,5/9/2026,3,18,Inventory System,Barcode Scanner Failure,Medium,23,Resolved,2
+5168,1/31/2026,2,1,POS Terminal,Payment Failure,High,133,Resolved,7
+5169,5/17/2026,1,1,POS Terminal,Payment Failure,High,132,Resolved,12.5
+5170,2/8/2026,6,4,POS Terminal,Receipt Printer Error,Medium,26,Resolved,7.5
+5171,3/2/2026,9,19,Inventory System,Stock Count Mismatch,Low,24,Resolved,3
+5172,4/12/2026,6,27,Payment System,Refund Processing Error,Medium,26,Resolved,2.5
+5173,3/17/2026,2,12,Network,VPN Connection Issue,Medium,35,Resolved,6.5
+5174,3/7/2026,3,3,POS Terminal,Card Reader Failure,High,146,Resolved,12
+5175,5/31/2026,5,13,Printer,Paper Jam,Low,12,Resolved,3.5
+5176,1/10/2026,10,9,Network,Internet Outage,Critical,246,Open,
+5177,2/6/2026,12,3,POS Terminal,Card Reader Failure,High,128,Resolved,23
+5178,3/19/2026,10,4,POS Terminal,Receipt Printer Error,Medium,50,Resolved,3.5
+5179,5/12/2026,10,3,POS Terminal,Card Reader Failure,High,60,Resolved,18.5
+5180,4/18/2026,3,5,Workstation,Login Failure,Medium,47,Resolved,5
+5181,5/19/2026,4,2,POS Terminal,Frozen Screen,Medium,49,Resolved,11.5
+5182,1/13/2026,6,20,Inventory System,Application Timeout,Medium,35,Resolved,2.5
+5183,2/25/2026,2,15,Printer,Invoice Not Printing,Medium,40,Resolved,10
+5184,5/7/2026,4,6,Workstation,Application Crash,High,140,Resolved,21.5
+5185,1/31/2026,8,6,Workstation,Application Crash,High,108,Resolved,21
+5186,4/29/2026,11,25,Payment System,Payment Authorization Delay,High,67,Resolved,14
+5187,4/7/2026,7,19,Inventory System,Stock Count Mismatch,Low,5,Resolved,1.5
+5188,5/10/2026,5,14,Printer,Toner Low,Low,15,Resolved,4
+5189,3/17/2026,5,7,Workstation,Slow Performance,Low,23,Resolved,1.5
+5190,3/11/2026,11,28,Payment System,Batch Settlement Error,High,98,Resolved,23.5
+5191,3/9/2026,2,13,Printer,Paper Jam,Low,7,Resolved,1.5
+5192,5/4/2026,8,2,POS Terminal,Frozen Screen,Medium,55,Resolved,9.5
+5193,4/17/2026,1,26,Payment System,Card Reader Timeout,Critical,223,Resolved,21
+5194,2/22/2026,10,7,Workstation,Slow Performance,Low,5,Resolved,2
+5195,5/20/2026,11,1,POS Terminal,Payment Failure,High,74,Resolved,20
+5196,3/27/2026,11,20,Inventory System,Application Timeout,Medium,23,Resolved,11.5
+5197,1/10/2026,1,16,Printer,Driver Error,Medium,44,Resolved,3.5
+5198,3/1/2026,4,2,POS Terminal,Frozen Screen,Medium,38,Resolved,6
+5199,4/20/2026,8,4,POS Terminal,Receipt Printer Error,Medium,40,Resolved,8
+5200,1/28/2026,12,25,Payment System,Payment Authorization Delay,High,123,Resolved,23

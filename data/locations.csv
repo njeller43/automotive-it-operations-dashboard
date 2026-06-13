@@ -1,0 +1,13 @@
+﻿location_id,location_name,city,state,region,service_bays,store_open_year
+1,Palomar Centre,Lexington,KY,Central KY,6,2018
+2,Stockton Way,Lexington,KY,Central KY,5,2020
+3,Hamburg,Lexington,KY,Central KY,7,2019
+4,North Broadway,Lexington,KY,Central KY,4,2017
+5,Nicholasville Road,Lexington,KY,Central KY,6,2016
+6,Tates Creek,Lexington,KY,Central KY,5,2021
+7,Richmond Road,Lexington,KY,Central KY,6,2018
+8,Polo Club Boulevard,Lexington,KY,Central KY,5,2020
+9,Richmond Bypass,Richmond,KY,Eastern KY,4,2019
+10,Shelbyville Road,Louisville,KY,Louisville Metro,8,2015
+11,Hurstbourne Parkway,Louisville,KY,Louisville Metro,7,2017
+12,Dixie Highway,Louisville,KY,Louisville Metro,6,2016

@@ -1,0 +1,37 @@
+﻿employee_id,first_name,last_name,role,location_id,hire_date
+1001,Amanda,Brooks,Store Manager,1,2/15/2016
+1002,Tyler,Jenkins,Technician,1,4/17/2023
+1003,Brandon,Hall,Technician,1,8/12/2024
+1004,Jacob,Turner,Store Manager,2,9/11/2017
+1005,Megan,Reed,Technician,2,6/6/2022
+1006,Dustin,Miller,Technician,2,2/10/2020
+1007,Kyle,Foster,Store Manager,3,5/21/2018
+1008,Cody,Smith,Technician,3,1/8/2024
+1009,Ashley,Morgan,Technician,3,11/15/2021
+1010,Ryan,Thompson,Store Manager,4,11/7/2016
+1011,Travis,Baker,Technician,4,9/18/2023
+1012,Ethan,Collins,Technician,4,4/29/2024
+1013,Jennifer,Ross,Store Manager,5,1/15/2018
+1014,Austin,Carter,Technician,5,1/8/2024
+1015,Zachary,Moore,Technician,5,11/15/2021
+1016,Derek,Lewis,Store Manager,6,11/7/2016
+1017,Brittany,Hughes,Technician,6,9/18/2023
+1018,Justin,Ward,Technician,6,4/29/2024
+1019,Nathan,Clark,Store Manager,7,1/15/2018
+1020,Caleb,Price,Technician,7,1/24/2022
+1021,Stephanie,Bennett,Technician,7,1/16/2023
+1022,Logan,Richardson,Store Manager,8,6/5/2017
+1023,Jordan,White,Technician,8,8/9/2021
+1024,Eric,Cooper,Technician,8,3/17/2025
+1025,Samantha,Hill,Store Manager,9,4/22/2019
+1026,Matthew,Parker,Technician,9,6/12/2023
+1027,Hunter,Gray,Technician,9,1/19/2023
+1028,Kevin,Murphy,Store Manager,10,9/9/2019
+1029,Jessica,Powell,Technician,10,11/14/2022
+1030,Dylan,Scott,Technician,10,3/2/2020
+1031,Andrew,Foster,Store Manager,11,4/10/2017
+1032,Tyler,King,Technician,11,1/20/2025
+1033,Lauren,Sanders,Technician,11,2/1/2021
+1034,Chris,Mitchell,Store Manager,12,7/30/2018
+1035,Cameron,Evans,Technician,12,11/27/2023
+1036,Josh,Phillips,Technician,12,6/24/2024
